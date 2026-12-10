@@ -15,6 +15,7 @@ function App(){
     inputRef.current.focus()
   }
 
+ 
 
   return(
     <>
@@ -33,7 +34,7 @@ function App(){
     <br /><br />
 
     <button onClick={focus}>Focus</button>
-    <button>Welcomee</button>
+    <button onClick={welcome} style={{marginLeft:"5px"}}>Welcome</button>
     </>
   )
 }
